@@ -1,0 +1,7 @@
+[package]
+name = "indefinite-integral"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+mathcore = "0.3.1"
